@@ -24,3 +24,11 @@ When selecting a row from the table and clicking on the *Remove users* button fr
 For the possible error messages to be displayed, refer to [the users section of the API Wiki](https://github.com/darkhorrow/example-business-java-api/wiki/Users).
 
 ![Users Page Remove User](images/remove-user.png)
+
+---
+
+**Note**:
+
+At least a single admin must exist in the system, so deletion will be forbidden with the last one. However, the API permits self-deletion.
+
+---
